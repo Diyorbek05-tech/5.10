@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <header class="hidden md:block md:flex justify-between items-center p-4">
+      <div>
+        <img src="./assets/Logo.png" alt="" />
+      </div>
+      <div class="flex gap-1 items-center">
+        <img src="./assets/location.png" alt="" />
+        <h4
+          class="text-[15px] text-[#333333] underline decoration-yellow-300 decoration-2 underline-offset-2"
+        >
+          Йошкар-Ола
+        </h4>
+      </div>
+      <h4 class="text-[15px] text-[#333333]">О компании ∇</h4>
+      <h4 class="text-[15px] text-[#333333]">Блог</h4>
+      <h4 class="text-[15px] text-[#333333]">Частые вопросы</h4>
+      <h4 class="text-[15px] text-[#333333]">Сервис и гарантия</h4>
+      <h4 class="text-[15px] text-[#333333]">Доставка и оплата</h4>
+      <h4 class="text-[15px] text-[#333333]">Дилерам</h4>
+      <h4 class="text-[15px] text-[#333333]">Контакты</h4>
+      <div>
+        <h3 class="text-[#000000] text-[20px]">8 800 444-00-27</h3>
+        <p class="text-[#555555] text-[11px]">бесплатно по России</p>
+      </div>
+      <button
+        class="text-[#000000] text-[14px] py-[10px] px-3 border border-[#000000] rounded-lg"
+      >
+        Заказать звонок
+      </button>
+    </header>
+    <hr />
+
+    <nav class="flex justify-between items-center p-4 bg-white md:hidden">
+      <div class="text-lg font-bold">
+        <img src="./assets/Logo.png" alt="" />
+      </div>
+      <button id="menu-btn" class="text-2xl focus:outline-none">☰</button>
+    </nav>
+    <div id="menu" class="hidden flex-col gap-4 p-4 bg-white md:hidden">
+      <a href="#">Металлоискатели</a>
+      <a href="#">Оборудование для безопасности</a>
+      <a href="#">Тактические металлоискатели</a>
+      <a href="#">Очистители воздуха</a>
+      <a href="#">Дополнения и аксессуары</a>
+      <div class="flex gap-6 items-center mt-4">
+        <div class="flex gap-3 items-center">
+          <img src="./assets/chiqish.png" alt="" class="w-5 h-5" />
+          <p>Вход</p>
+        </div>
+        <img src="./assets/savat.png" alt="" class="w-6 h-6" />
+      </div>
+    </div>
+    <nav class="hidden md:flex justify-between p-4 items-center">
+      <div class="flex gap-12">
+        <a href="#">Металлоискатели</a>
+        <a href="#">Оборудование для безопасности</a>
+        <a href="#">Тактические металлоискатели</a>
+        <a href="#">Очистители воздуха</a>
+        <a href="#">Дополнения и аксессуары</a>
+      </div>
+      <div class="flex gap-10 items-center">
+        <div class="flex gap-3">
+          <img src="./assets/chiqish.png" alt="" />
+          <p>Вход</p>
+        </div>
+        <img src="./assets/savat.png" alt="" />
+      </div>
+    </nav>
+
+    <main class="md:flex md: justify-between mb-10">
+      <div>
+        <h1
+          class="text-[#000000] text-center text-[24px] md:text-[48px] max-w-[413px] mb-5"
+        >
+          Откройте для себя мир поиска и безопасности
+        </h1>
+        <h3
+          class="text-[#000000] text-center text-[15px] md:text-[20px] mb-[60px]"
+        >
+          Все о компании «Метаскан» за одну минуту
+        </h3>
+        <div class="text-center">
+          <button
+            class="bg-[#000000] rounded-lg mb-[70px] text-white py-[17px] px-5"
+          >
+            Смотреть видео >
+          </button>
+        </div>
+        <div class="flex justify-center mb-10 md:mb-0">
+          <img src="./assets/3dot.png" alt="" />
+        </div>
+      </div>
+      <div class="flex justify-center">
+        <img src="./assets/main.png" alt="" />
+      </div>
+    </main>
+
+    <section class="space-y-6 pl-5 p-2 md:flex md:justify-between md:gap-2">
+      <div class="flex bg-blue-900 p-4 items-center gap-4">
+        <div>
+          <h2 class="text-[#31D8EA] text-[20px] max-w-[322px] font-medium my-5">
+            Подводные металлоискатели
+          </h2>
+          <h4 class="text-[#31D8EA] text-[17px] max-w-[195px] font-medium my-5">
+            поиск на глубинах до 200 метров
+          </h4>
+        </div>
+        <img
+          src="./assets/podvoniye.png"
+          class="hidden md:block md:w-[230px] h-auto"
+        />
+      </div>
+
+      <div class="flex bg-blue-900 p-4 items-center gap-4">
+        <div>
+          <h2 class="text-[#31D8EA] text-[20px] max-w-[322px] font-medium my-5">
+            Подводные металлоискатели
+          </h2>
+          <h4 class="text-[#31D8EA] text-[17px] max-w-[195px] font-medium my-5">
+            поиск на глубинах до 200 метров
+          </h4>
+        </div>
+        <img
+          src="./assets/podvoniye.png"
+          class="hidden md:block md:w-[230px] h-auto"
+        />
+      </div>
+
+      <div class="flex bg-blue-900 p-4 items-center gap-4">
+        <div>
+          <h2 class="text-[#31D8EA] text-[20px] max-w-[322px] font-medium my-5">
+            Подводные металлоискатели
+          </h2>
+          <h4 class="text-[#31D8EA] text-[17px] max-w-[195px] font-medium my-5">
+            поиск на глубинах до 200 метров
+          </h4>
+        </div>
+        <img
+          src="./assets/podvoniye.png"
+          class="hidden md:block md:w-[230px] h-auto"
+        />
+      </div>
+    </section>
+
+    <section class="md:flex p-2 gap-6">
+      <img src="./assets/grut.png" alt="" />
+      <div class="flex flex-col justify-center">
+        <p class="max-w-[640px] md:text-[26px] mb-7">
+          Украшения, монеты, реликвии, самородки или металлический лом — любая
+          цель найдётся, если искать её с помощью металлоискателей Метаскан!
+        </p>
+        <p class="underline text-[16px] decoration-yellow-300">
+          Как выбрать металлоискатель?
+        </p>
+        <div>
+          <button
+            class="rounded-xl mt-12 text-[18px] py-[17px] px-5 text-[white] bg-black"
+          >
+            Все грунтовые металлоискатели
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-6 grid grid-cols-1 gap-6 md:grid-cols-3 md:gap-6">
+      <div class="flex flex-col gap-6">
+        <div class="bg-black rounded-xl overflow-hidden">
+          <div class="flex flex-col items-center gap-4 px-4 pt-6">
+            <h2 class="text-white text-xl md:text-4xl font-bold">Ultrascan</h2>
+            <p class="text-white text-lg">Безкомпромиссное решение</p>
+            <p class="text-white text-sm text-center leading-relaxed">
+              Определяет все металлы <br />
+              Большая глубина поиска <br />
+              Готов к работе в трудных условиях
+            </p>
+            <h4 class="text-white font-semibold">от 21 500 ₽</h4>
+            <button
+              class="border border-gray-300 px-6 py-2 rounded-lg text-gray-200 hover:bg-gray-900 transition"
+            >
+              Узнайте подробнее
+            </button>
+          </div>
+          <img class="w-full" src="./assets/ultrascan.png" alt="Ultrascan" />
+        </div>
+
+        <div
+          class="bg-white flex flex-col items-center gap-4 p-4 rounded-lg shadow"
+        >
+          <h2 class="text-2xl font-semibold">Дополнения и аксессуары</h2>
+          <p class="text-gray-600 text-sm text-center">
+            Прокачайте свой металлоискатель! Дополнительные катушки, зарядные
+            устройства, совки и многое другое для комфортного поиска.
+          </p>
+          <div class="flex gap-2">
+            <img src="./assets/aksesuar1.png" alt="аксессуар" />
+            <img src="./assets/aksesuar2.png" alt="аксессуар" />
+            <img src="./assets/aksesuar3.png" alt="аксессуар" />
+          </div>
+          <button
+            class="border px-6 py-2 rounded-lg text-black hover:bg-gray-100"
+          >
+            Посмотреть аксессуары
+          </button>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-6">
+        <div class="bg-white rounded-xl shadow">
+          <img class="w-full" src="./assets/delta75.png" alt="Delta 75" />
+          <div class="flex flex-col items-center bg-gray-50 gap-4 p-4">
+            <h3 class="text-2xl font-semibold">MetaScan Delta 75</h3>
+            <p class="text-gray-600 text-sm text-center leading-relaxed">
+              Определяет все металлы <br />
+              Большая глубина поиска <br />
+              До 10 часов без подзарядки
+            </p>
+            <div class="flex items-center gap-4">
+              <h3 class="text-xl font-bold">11 700 ₽</h3>
+              <button
+                class="bg-black text-white px-5 py-2 rounded-lg flex items-center gap-2 hover:bg-gray-800"
+              >
+                Купить <img src="./assets/Savatb.png" alt="корзина" />
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow">
+          <img class="w-full" src="./assets/A250.png" alt="A 250" />
+          <div class="flex flex-col items-center bg-gray-50 gap-4 p-4">
+            <h3 class="text-2xl font-semibold">MetaScan A 250</h3>
+            <p class="text-gray-600 text-sm text-center leading-relaxed">
+              Самый доступный в линейке <br />
+              Включил и пошел <br />
+              Легкий и прочный
+            </p>
+            <div class="flex items-center gap-4">
+              <h3 class="text-xl font-bold">7 300 ₽</h3>
+              <button
+                class="bg-black text-white px-5 py-2 rounded-lg flex items-center gap-2 hover:bg-gray-800"
+              >
+                Купить <img src="./assets/Savatb.png" alt="корзина" />
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-6">
+        <div class="bg-white rounded-xl shadow">
+          <img class="w-full" src="./assets/find.png" alt="Find" />
+          <div class="flex flex-col items-center bg-gray-50 gap-4 p-4">
+            <h3 class="text-2xl font-semibold">MetaScan Delta 75</h3>
+            <p class="text-gray-600 text-sm text-center leading-relaxed">
+              Определяет все металлы <br />
+              Большая глубина поиска <br />
+              До 10 часов без подзарядки
+            </p>
+            <div class="flex items-center gap-4">
+              <h3 class="text-xl font-bold">14 500 ₽</h3>
+              <button
+                class="bg-black text-white px-5 py-2 rounded-lg flex items-center gap-2 hover:bg-gray-800"
+              >
+                Купить <img src="./assets/Savatb.png" alt="корзина" />
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-black rounded-xl p-6 flex flex-col gap-6">
+          <h3 class="text-white text-3xl font-semibold">Найди своё!</h3>
+          <p class="text-white text-sm border-b border-gray-600 pb-2">
+            Подберите идеальный металлоискатель для ваших задач и отправляйтесь
+            на поиск
+          </p>
+
+          <div class="flex justify-between items-center">
+            <h4 class="text-white text-lg">Что ищем?</h4>
+            <h5 class="text-yellow-400 text-sm">01/03</h5>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4">
+            <div class="flex gap-3 items-center bg-[#1F1F1F] p-3 rounded-lg">
+              <img src="./assets/monet.png" alt="монеты" />
+              <p class="text-white">Монеты</p>
+            </div>
+            <div class="flex gap-3 items-center bg-[#1F1F1F] p-3 rounded-lg">
+              <img src="./assets/tilla.png" alt="самородки" />
+              <p class="text-white">Самородки</p>
+            </div>
+            <div class="flex gap-3 items-center bg-[#1F1F1F] p-3 rounded-lg">
+              <img src="./assets/uzuk.png" alt="украшения" />
+              <p class="text-white">Украшения</p>
+            </div>
+            <div class="flex gap-3 items-center bg-[#1F1F1F] p-3 rounded-lg">
+              <img src="./assets/metal.png" alt="металлолом" />
+              <p class="text-white">Металлолом</p>
+            </div>
+          </div>
+
+          <div class="flex justify-center pt-10">
+            <button
+              class="bg-black border px-20 py-2 text-white rounded-lg hover:bg-gray-800"
+            >
+              Далее
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-8 bg-white">
+      <h3
+        class="text-black text-[32px] md:text-[48px] font-semibold py-4 text-center md:text-left"
+      >
+        Оборудование для безопасности
+      </h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 md:items-center gap-6">
+        <div class="flex justify-center md:justify-start">
+          <img
+            src="./assets/bezopasnost.png"
+            alt="Безопасность"
+            class="max-w-full h-auto rounded-xl shadow"
+          />
+        </div>
+
+        <div class="p-4 md:p-7">
+          <p
+            class="max-w-[500px] text-black text-[20px] md:text-[26px] leading-relaxed"
+          >
+            Широкая линейка металлодетекторов с интеллектуальными функциями на
+            страже безопасности более 3000 клиентов
+          </p>
+
+          <div class="flex flex-wrap gap-4 text-[#333333] text-[16px] mt-4">
+            <a class="hover:underline hover:decoration-red-500" href="#"
+              >Сертификаты</a
+            >
+            <a class="hover:underline hover:decoration-red-500" href="#"
+              >Антитеррористические требования</a
+            >
+          </div>
+
+          <button
+            class="border flex justify-center bg-black px-6 md:px-[150px] py-2 rounded-lg my-4 text-white hover:bg-blue-900 transition-all duration-300"
+          >
+            Всё оборудование для безопасности
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid grid-cols-1 gap-6 md:grid-cols-3 py-8">
+      <div
+        class="flex flex-col items-center p-6 bg-white rounded-xl shadow-md hover:shadow-xl transition-shadow duration-300"
+      >
+        <div class="mb-4">
+          <img
+            src="./assets/500prtv.png"
+            alt="ARENA 5000 PR TV"
+            class="h-56 object-contain"
+          />
+        </div>
+        <h3 class="text-black text-2xl font-semibold mb-2">ARENA 5000 PR TV</h3>
+        <p class="text-gray-600 text-base text-center mb-4">
+          Соответствует требованием МВД и ГОСТ Р 53705-2009<br />
+          Возможность селективной настройки прибора
+        </p>
+        <div class="flex items-center gap-4 mt-auto">
+          <h3 class="text-black text-xl font-bold">от 89 000 ₽</h3>
+          <button
+            class="flex items-center gap-2 bg-black px-5 py-2 rounded-lg text-white hover:bg-blue-900 transition"
+          >
+            Купить <img src="./assets/Savatb.png" alt="" class="w-5 h-5" />
+          </button>
+        </div>
+      </div>
+
+      <div
+        class="flex flex-col items-center p-6 bg-white rounded-xl shadow-md hover:shadow-xl transition-shadow duration-300"
+      >
+        <div class="mb-4">
+          <img
+            src="./assets/8000st.png"
+            alt="ARENA 8000ST"
+            class="h-56 object-contain"
+          />
+        </div>
+        <h3 class="text-black text-2xl font-semibold mb-2">ARENA 8000ST</h3>
+        <p class="text-gray-600 text-base text-center mb-4">
+          Соответствует требованием МВД и ГОСТ Р 53705-2009<br />
+          Возможность селективной настройки прибора
+        </p>
+        <div class="flex items-center gap-4 mt-auto">
+          <h3 class="text-black text-xl font-bold">от 89 000 ₽</h3>
+          <button
+            class="flex items-center gap-2 bg-black px-5 py-2 rounded-lg text-white hover:bg-blue-900 transition"
+          >
+            Купить <img src="./assets/Savatb.png" alt="" class="w-5 h-5" />
+          </button>
+        </div>
+      </div>
+
+      <div
+        class="flex flex-col items-center p-6 bg-white rounded-xl shadow-md hover:shadow-xl transition-shadow duration-300"
+      >
+        <div class="mb-4">
+          <img
+            src="./assets/arenascan.png"
+            alt="Арена-скан"
+            class="h-56 object-contain"
+          />
+        </div>
+        <h3 class="text-black text-2xl font-semibold mb-2">Арена-скан</h3>
+        <p class="text-gray-600 text-base text-center mb-4">
+          Соответствует требованием МВД и ГОСТ Р 53705-2009<br />
+          Возможность селективной настройки прибора
+        </p>
+        <div class="flex items-center gap-4 mt-auto">
+          <h3 class="text-black text-xl font-bold">от 89 000 ₽</h3>
+          <button
+            class="flex items-center gap-2 bg-black px-5 py-2 rounded-lg text-white hover:bg-blue-900 transition"
+          >
+            Купить <img src="./img/korr.svg" alt="" class="w-5 h-5" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#FFFFFF] rounded-lg p-8">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+        <h3 class="text-[36px] md:text-[48px] text-[#000000]">Видео</h3>
+        <div
+          class="flex flex-col md:flex-row md:gap-6 text-[#AEAEAE] text-[18px]"
+        >
+          <a class="hover:text-[#000000] hover:underline" href="#">Последние</a>
+          <a class="hover:text-[#000000] hover:underline" href="#"
+            >Передача «Чувство металла»</a
+          >
+          <a class="hover:text-[#000000] hover:underline" href="#">СМИ о нас</a>
+          <a class="hover:text-[#000000] hover:underline" href="#"
+            >Продукция Метаскан</a
+          >
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 gap-6 md:grid-cols-2 mt-6">
+        <div>
+          <img
+            class="rounded-lg w-full"
+            src="./assets/videobg.png"
+            alt="video background"
+          />
+        </div>
+
+        <div class="flex flex-col gap-4">
+          <div
+            class="flex justify-center items-center bg-[#F2F2F2] rounded-lg p-4"
+          >
+            <button
+              class="flex items-center gap-2 px-4 py-2 rounded-full bg-[#FF0000] text-white hover:bg-red-700 transition"
+            >
+              <img src="./assets/youtube.png" alt="YouTube" />
+              Подпишитесь на наш YouTube-канал
+            </button>
+          </div>
+
+          <div class="flex gap-4">
+            <div class="aspect-video w-40">
+              <img
+                class="w-full rounded-lg"
+                src="./assets/video1.png"
+                alt="video 1"
+              />
+            </div>
+            <div>
+              <button
+                class="border rounded-lg bg-[#000000] px-4 py-2 text-[#FFFFFF] hover:bg-blue-900 transition"
+              >
+                СМИ о нас
+              </button>
+              <p class="text-[16px] text-[#000000] mt-2">
+                Тактический металлоискатель Alfamarine 5000 в «Итоги недели» на
+                НТВ
+              </p>
+            </div>
+          </div>
+
+          <div class="flex gap-4">
+            <div class="aspect-video w-40">
+              <img
+                class="w-full rounded-lg"
+                src="./assets/video2.png"
+                alt="video 2"
+              />
+            </div>
+            <div>
+              <button
+                class="border rounded-lg bg-[#000000] px-4 py-2 text-[#FFFFFF] hover:bg-blue-900 transition"
+              >
+                Выставки и конференции
+              </button>
+              <p class="text-[16px] text-[#000000] mt-2">
+                Металлоискатели Metascan Ultrascan на выставке Kazan Digital
+                Week.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex gap-4">
+            <div class="aspect-video w-40">
+              <img
+                class="w-full rounded-lg"
+                src="./assets/video3.png"
+                alt="video 3"
+              />
+            </div>
+            <div>
+              <button
+                class="border rounded-lg bg-[#000000] px-4 py-2 text-[#FFFFFF] hover:bg-blue-900 transition"
+              >
+                Продукция Метаскан
+              </button>
+              <p class="text-[16px] text-[#000000] mt-2">
+                Металлоискатель Ultrascan — ваши новые возможности.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="px-5 py-10">
+      <h2 class="text-[#000000] text-[36px] md:text-[48px] pb-[30px] font-bold">
+        Новости компании
+      </h2>
+
+      <div class="p-6 bg-[#FFCD11] rounded-lg">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:items-center">
+          <h3 class="text-[#000000] text-[32px] md:text-[48px] font-semibold">
+            Наши успехи
+          </h3>
+          <p class="text-[18px] md:text-[20px] text-[#000000] leading-relaxed">
+            Собственный отдел разработки и контроль производства позволяют нам
+            воплощать наши идеи в продукты, которыми можно гордиться
+          </p>
+        </div>
+
+        <div
+          class="pt-[50px] grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6"
+        >
+          <div class="p-5 bg-[#FFD63A] rounded-lg shadow">
+            <div class="flex justify-between items-center">
+              <h5 class="text-[#000000] text-[28px] md:text-[30px] font-bold">
+                158 000
+              </h5>
+              <img src="./assets/uspex1.png" alt="Иконка" />
+            </div>
+            <p class="text-[#333333] text-base pt-3">
+              Металлоискателей произвели и доставили клиентам
+            </p>
+          </div>
+
+          <div class="p-5 bg-[#FFD63A] rounded-lg shadow">
+            <div class="flex justify-between items-center">
+              <h5 class="text-[#000000] text-[28px] md:text-[30px] font-bold">
+                10 патентов
+              </h5>
+              <img src="./assets/uspex2.png" alt="Иконка" />
+            </div>
+            <p class="text-[#333333] text-base pt-3">
+              Собственные разработки с постоянным совершенствованием технологий
+            </p>
+          </div>
+
+          <div class="p-5 bg-[#FFD63A] rounded-lg shadow">
+            <div class="flex justify-between items-center">
+              <h5 class="text-[#000000] text-[28px] md:text-[30px] font-bold">
+                17 лет
+              </h5>
+              <img src="./assets/usoex3.png" alt="Иконка" />
+            </div>
+            <p class="text-[#333333] text-base pt-3">
+              Успешной работы. Собственное производство с 2004 года
+            </p>
+          </div>
+
+          <div class="p-5 bg-[#FFD63A] rounded-lg shadow">
+            <div class="flex justify-between items-center">
+              <h5 class="text-[#000000] text-[28px] md:text-[30px] font-bold">
+                5 лет
+              </h5>
+              <img src="./assets/uspex4.png" alt="Иконка" />
+            </div>
+            <p class="text-[#333333] text-base pt-3">
+              Гарантия на все выпускаемые металлоискатели. Мы отвечаем за
+              качество.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="pt-6 bg-white">
+      <div class="pb-10 grid grid-cols-1 md:grid-cols-5 gap-8">
+        <div class="flex flex-col gap-3">
+          <h4 class="text-[#000000] text-lg font-semibold">
+            Грунтовые металлоискатели
+          </h4>
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >Metascan A250</a
+          >
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >Metascan Delta 45</a
+          >
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >Metascan Delta 75</a
+          >
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >Metascan Find</a
+          >
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >Metascan Tetta</a
+          >
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >Metascan UltraScan</a
+          >
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >Аксессуары</a
+          >
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h4 class="text-[#000000] text-lg font-semibold">
+            Оборудование для безопасности
+          </h4>
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >Ручной сканер Arena Scan</a
+          >
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >Монопанель ARENA F400ST(mono)</a
+          >
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >Рамочный металлоискатель ARENA 5000PR(t) NEW</a
+          >
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >ARENA 5000PR new 33 зон</a
+          >
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >ARENA 8000ST</a
+          >
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >ARENA – 5000PR(tv) – (6 , 12, 18 или 33 зон)</a
+          >
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h4 class="text-[#000000] text-lg font-semibold">AQUAmarine 100</h4>
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >AQUAmarine 200</a
+          >
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >AQUAmarine PRO</a
+          >
+          <h4 class="text-[#000000] text-lg font-semibold mt-4">
+            Очистители воздуха
+          </h4>
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >Ультрафиолетовые очистители «Метаскан»</a
+          >
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h4 class="text-[#000000] text-lg font-semibold">Покупателям</h4>
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >Доставка и оплата</a
+          >
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >Сервис и гарантия</a
+          >
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >Инструкции</a
+          >
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >Частые вопросы</a
+          >
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h4 class="text-[#000000] text-lg font-semibold">Компания</h4>
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >О компании</a
+          >
+          <a class="hover:underline text-[#666666] text-sm" href="">Новости</a>
+          <a class="hover:underline text-[#666666] text-sm" href="">Блог</a>
+          <a class="hover:underline text-[#666666] text-sm" href="">Дилерам</a>
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >Контакты и реквизиты</a
+          >
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >Metascan UltraScan</a
+          >
+          <a class="hover:underline text-[#666666] text-sm" href=""
+            >Аксессуары</a
+          >
+        </div>
+      </div>
+
+      <hr class="border-gray-300" />
+
+      <div
+        class="py-8 flex flex-col md:flex-row md:items-center md:justify-between gap-6 flex-wrap"
+      >
+        <div class="flex items-start gap-2">
+          <img src="./assets/call.png" alt="Телефон" />
+          <div>
+            <h5 class="text-[#000000] text-lg font-semibold">
+              8 800 444-00-27
+            </h5>
+            <p class="text-[#666666] text-sm">Бесплатный звонок по России</p>
+          </div>
+        </div>
+
+        <button
+          class="px-6 py-2 bg-[#FFCD11] rounded-lg text-[#000000] font-medium hover:bg-yellow-400 transition"
+        >
+          Заказать звонок
+        </button>
+
+        <div class="flex items-center gap-2">
+          <img src="./assets/sms.png" alt="Email" />
+          <a
+            class="text-[#000000] text-sm hover:underline"
+            href="mailto:info@metascan-md.com"
+            >info@metascan-md.com</a
+          >
+        </div>
+
+        <div class="flex items-center gap-2 max-w-[250px]">
+          <img src="./assets/location.png" alt="Адрес" />
+          <a class="text-[#000000] text-sm hover:underline" href="#">
+            420087, Казань, ул. Даурская, д. 20, помещ. 8 <br />Пн-вс, 8:00 —
+            21:00
+          </a>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <img src="./assets/iconsfooter.png" alt="Соцсети" />
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const btn = document.getElementById("menu-btn");
+      const menu = document.getElementById("menu");
+
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+        menu.classList.toggle("flex");
+      });
+    </script>
+  </body>
+</html>
